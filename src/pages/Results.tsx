@@ -27,7 +27,7 @@ export function Results({
   onHome
 }: ResultsProps) {
   const correct = records.filter((r) => r.correct).length;
-  const accuracy = records.length ? Math.round(correct / records.length * 100) : 0;
+  const accuracy = records.length ? Math.round(correct / records.length) * 100 : 0;
   const verdict =
   accuracy >= 85 ? 'Ship it.' : accuracy >= 60 ? 'Solid, with gaps.' : 'Worth another run.';
 
